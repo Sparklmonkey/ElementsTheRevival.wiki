@@ -91,3 +91,4 @@ public class Card : ScriptableObject
 }
 ```
 Note: I am aware there is not much difference except for the addition "Counters". But the idea is to have it as a scriptable object so that it will be easier to modify each card, or even add new cards.
+I also plan on using Odin Inspector to make it a bit prettier to manage
