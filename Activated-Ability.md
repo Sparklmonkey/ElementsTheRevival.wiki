@@ -2,7 +2,7 @@
 
 This is an abstract class that will dictate the necessary behaviours needed for any Activated Ability, for Creatures, Artifacts and Spells.
 
-```
+```csharp
 public abstract class ActivatedAbility
 {
     public abstract bool NeedsTarget();
