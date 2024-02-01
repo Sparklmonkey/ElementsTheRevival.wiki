@@ -1,5 +1,9 @@
 # Ai Scriptable Object
 
+This can be used to create new Ai enemies. The new script must be placed underneath the corresponding Ai level you want. 
+**NOTE** Ai Level 0, 1 and 4 cannot have set decks as they are randomly generated. If you want the Ai to have a set deck, it will need to be either level 2, 3 or False God.
+I plan on expanding this class to include easier to modify Ai values, such as Mark level and set draw count as a int parameter.
+
 ```csharp
 public class EnemyAi : ScriptableObject
 {
